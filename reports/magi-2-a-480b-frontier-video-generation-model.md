@@ -3,15 +3,15 @@
 | Field | Value |
 |---|---|
 | **Score** | 1 |
-| **Author** | [s_u_d_o](https://news.ycombinator.com/user?id=s_u_d_o) |
-| **Comments** | [0](https://news.ycombinator.com/item?id=50665865) |
-| **Posted** | Fri, 27 Nov 2026 11:57:40 GMT |
+| **Author** | [gmays](https://news.ycombinator.com/user?id=gmays) |
+| **Comments** | [0](https://news.ycombinator.com/item?id=50683698) |
+| **Posted** | Sun, 29 Nov 2026 00:28:01 GMT |
 
 ## Link
-https://www.youtube.com/watch?v=in5bRvId5BM
+https://sand.ai/blog/magi-2/
 
 ## Article Preview
-- YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy &amp; Safety How YouTube works Test new features NFL Sunday Ticket &copy; 2026 Google LLC
+MAGI-2: A 480B Frontier Video Generation Model Research API Platform About Us November 24, 2026•RESEARCH A 480B Frontier Video Generation Model Watch Showcase Explore Architecture In August 2026, we released MAGI-2 Preview [1] (~114B total parameters, ~6B active), a research release introducing our Multi-Head Latent MoE architecture alongside our early findings on scaling video generation efficiently. Today, we are launching MAGI-2 —our full-scale flagship model built by scaling model capacity, systems, and data together , paired with targeted post-training and 1080p upscaling. MAGI-2 scales the base model more than 4× to 480B total parameters and ~28B active parameters and expands pre-training data roughly 3× to 4T tokens . It generates up to 30 seconds of 1080p, 25 fps native audio-video, supports omni-reference across images, video, and audio (up to 20 media items per native request), precision timeline control, and video editing. Scaling these foundations in lockstep delivered stea
 
 ---
-_Auto-generated · Fri, 27 Nov 2026 12:04:24 GMT_
+_Auto-generated · Sun, 29 Nov 2026 00:33:37 GMT_
